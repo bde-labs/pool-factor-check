@@ -1,0 +1,18 @@
+{
+  "program": "fannie_fixed",
+  "issue_date": "2026-01-15",
+  "original_face": 100000000,
+  "pass_through_rate": "5.500",
+  "original_term": 360,
+  "same_month_concentration_gt_50pct": false,
+  "loans": [
+    {"id": "A1", "note_rate": "5.875", "guaranty_fee_bps": "12.5", "servicing_fee_bps": "25", "upb": 59606546, "remaining_term": 355, "loan_age": 5},
+    {"id": "A2", "note_rate": "6.000", "guaranty_fee_bps": "20", "servicing_fee_bps": "30", "upb": 39737698, "remaining_term": 354, "loan_age": 6}
+  ],
+  "months": [
+    {"period": "2026-03", "begin_upb": 100000000, "end_upb": 99818178, "scheduled_principal": 101904, "unscheduled_principal": 79918, "gross_wac": "5.940", "wam": 358, "wala": 2, "stated": {"factor": "0.99818178", "smm": "0.080000", "cpr": "0.9558", "psa": "159.30", "wac": null, "wam": null, "wala": null}},
+    {"period": "2026-04", "begin_upb": 99818178, "end_upb": 99596193, "scheduled_principal": 102326, "unscheduled_principal": 119659, "gross_wac": "5.940", "wam": 357, "wala": 3, "stated": {"factor": "0.99596193", "smm": "0.120000", "cpr": "1.4305", "psa": "178.82", "wac": null, "wam": null, "wala": null}},
+    {"period": "2026-05", "begin_upb": 99596193, "end_upb": 99344244, "scheduled_principal": 102709, "unscheduled_principal": 149240, "gross_wac": "5.940", "wam": 356, "wala": 4, "stated": {"factor": "0.99344244", "smm": "0.150000", "cpr": "1.7852", "psa": "178.52", "wac": "5.925", "wam": "355", "wala": "5"}}
+  ],
+  "aggregate": null
+}

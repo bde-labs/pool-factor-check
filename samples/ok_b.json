@@ -1,0 +1,17 @@
+{
+  "program": "ginnie_ii",
+  "issue_date": "2026-02-10",
+  "original_face": 50000000,
+  "pass_through_rate": "5.000",
+  "original_term": 360,
+  "same_month_concentration_gt_50pct": true,
+  "loans": [
+    {"id": "B1", "note_rate": "5.500", "guaranty_fee_bps": "0", "servicing_fee_bps": "50", "upb": 24934635, "remaining_term": 358, "loan_age": 2},
+    {"id": "B2", "note_rate": "5.625", "guaranty_fee_bps": "0", "servicing_fee_bps": "62.5", "upb": 24934635, "remaining_term": 358, "loan_age": 2}
+  ],
+  "months": [
+    {"period": "2026-04", "begin_upb": 50000000, "end_upb": 49935996, "scheduled_principal": 54015, "unscheduled_principal": 9989, "gross_wac": "5.600", "wam": 359, "wala": 0, "stated": {"factor": "0.99871992", "smm": "0.020000", "cpr": "0.2397", "psa": "119.87", "wac": null, "wam": null, "wala": null}},
+    {"period": "2026-05", "begin_upb": 49935996, "end_upb": 49869270, "scheduled_principal": 54256, "unscheduled_principal": 12470, "gross_wac": "5.600", "wam": 358, "wala": 1, "stated": {"factor": "0.99738540", "smm": "0.024999", "cpr": "0.2996", "psa": "149.79", "wac": "5.563", "wam": "358", "wala": "2"}}
+  ],
+  "aggregate": {"pools": ["ok_a.json", "ok_b.json"], "stated": {"smm": "0.108257", "cpr": "1.2914", "psa_method": "balance"}}
+}

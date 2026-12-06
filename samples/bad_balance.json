@@ -1,0 +1,15 @@
+{
+  "program": "other",
+  "issue_date": "2026-01-15",
+  "original_face": 1000000,
+  "pass_through_rate": "5.000",
+  "original_term": 360,
+  "same_month_concentration_gt_50pct": false,
+  "loans": [
+    {"id": "T1", "note_rate": "5.250", "guaranty_fee_bps": "0", "servicing_fee_bps": "25", "upb": 900000, "remaining_term": 358, "loan_age": 2}
+  ],
+  "months": [
+    {"period": "2026-03", "begin_upb": 900000, "end_upb": 950000, "scheduled_principal": 0, "unscheduled_principal": 0, "gross_wac": "5.250", "wam": 358, "wala": 2}
+  ],
+  "aggregate": null
+}
